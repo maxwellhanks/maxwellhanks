@@ -1,6 +1,8 @@
 ## About me ✏️
 
-Hi! I'm Maxwell (Max, Muzz), a final-year Bachelor of Mathematics student majoring in Mathematical Artificial Intelligence at UQ. I enjoy building projects across machine learning, statistics, and finance, and read the wonderful literature and research behind them for fun.
+Hi! I'm Maxwell (Max, Muzz), a final-year Bachelor of Mathematics student majoring in Mathematical Artificial Intelligence at the University of Queensland.
+
+My research interests include, but not limited to artificial intelligence, data science, machine learning theory, applied statistics, analysis, measure, linear algebra, and optimization techniques. I'm also currently exploring systems programming, C, Rust, and HPC.
 
 ## 💻 Techstack:
 **Languages**
