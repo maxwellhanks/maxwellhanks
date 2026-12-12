@@ -43,4 +43,19 @@ My research interests include artificial intelligence, data science, machine lea
 
 **Tools & Environment**
 
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Ghostty](https://custom-icon-badges.demolab.com/badge/Ghostty-0000ff?logo=ghostty_term) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white) ![Jupyter](https://img.shields.io/badge/jupyter-%23F37626.svg?style=plastic&logo=jupyter&logoColor=white) ![JUnit5](https://img.shields.io/badge/JUnit5-C21325?logo=junit5&logoColor=fff) ![LaTeX](https://img.shields.io/badge/LaTeX-00A0A0?logo=latex&logoColor=fff) ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=plastic&logo=linux&logoColor=black) ![Unix](https://img.shields.io/badge/unix-%23333333.svg?style=plastic&logo=gnometerminal&logoColor=white) ![Vim](https://img.shields.io/badge/vim-%23019733.svg?style=plastic&logo=vim&logoColor=white) ![Neovim](https://img.shields.io/badge/neovim-%2357A143.svg?style=plastic&logo=neovim&logoColor=white) ![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?&logo=obsidian&logoColor=white) ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white) ![Zed](https://img.shields.io/badge/Zed-white?logo=zedindustries&logoColor=084CCF)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff) 
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) 
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) 
+![Ghostty](https://custom-icon-badges.demolab.com/badge/Ghostty-0000ff?logo=ghostty_term) 
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white) 
+![Jupyter](https://img.shields.io/badge/jupyter-%23F37626.svg?style=plastic&logo=jupyter&logoColor=white) 
+![JUnit5](https://img.shields.io/badge/JUnit5-C21325?logo=junit5&logoColor=fff) 
+![LaTeX](https://img.shields.io/badge/LaTeX-00A0A0?logo=latex&logoColor=fff) 
+![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=plastic&logo=linux&logoColor=black) 
+![Unix](https://img.shields.io/badge/unix-%23333333.svg?style=plastic&logo=gnometerminal&logoColor=white) 
+![Vim](https://img.shields.io/badge/vim-%23019733.svg?style=plastic&logo=vim&logoColor=white) 
+![Neovim](https://img.shields.io/badge/neovim-%2357A143.svg?style=plastic&logo=neovim&logoColor=white) 
+![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?&logo=obsidian&logoColor=white) 
+![uv](https://img.shields.io/badge/uv-261230.svg?logo=uv&logoColor=#de5fe9) 
+![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white) 
+![Zed](https://img.shields.io/badge/Zed-white?logo=zedindustries&logoColor=084CCF)
