@@ -18,6 +18,7 @@ My research interests include artificial intelligence, data science, machine lea
 ![MATLAB](https://img.shields.io/badge/matlab-%230076A8.svg?style=plastic&logo=mathworks&logoColor=white) 
 ![R](https://img.shields.io/badge/R-%23276DC3.svg?logo=r&logoColor=white) 
 ![Rust](https://img.shields.io/badge/Rust-%23000000.svg?logo=rust&logoColor=white) 
+[![TOML](https://img.shields.io/badge/TOML-9C4121?logo=toml&logoColor=fff)](#)
 
 **Data Science & ML**
 
@@ -39,6 +40,7 @@ My research interests include artificial intelligence, data science, machine lea
 ![Ghostty](https://custom-icon-badges.demolab.com/badge/Ghostty-0000ff?logo=ghostty_term) 
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?logo=intellij-idea&logoColor=white) 
 ![Jupyter](https://img.shields.io/badge/Jupyter-ffffff?logo=Jupyter) 
+[![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-1D99F3?logo=kdeplasma&logoColor=fff)](#)
 ![LaTeX](https://img.shields.io/badge/LaTeX-00A0A0?logo=latex&logoColor=fff) 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) 
 ![Unix](https://img.shields.io/badge/unix-%23333333.svg?style=plastic&logo=gnometerminal&logoColor=white) 
