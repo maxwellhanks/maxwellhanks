@@ -2,7 +2,7 @@
 
 Hi! I'm Maxwell (Max, Muzz), a final-year Bachelor of Mathematics student majoring in Mathematical AI at the University of Queensland. I plan on enrolling in a Bachelor of Mathematics (Honours) in 2028 :o
 
-My research interests include artificial intelligence, data science, machine learning theory, applied statistics, analysis, measure, linear algebra, and optimization techniques. I'm also currently exploring systems programming, C, Rust, and HPC.
+My interests include, but not limited to artificial intelligence, data science, machine learning theory, applied statistics, linear algebra, optimization techniques. I'm also currently exploring financial risk/insurance, systems programming in C and Rust, and high performance computing (CUDA, C++).
 
 ## 💻 Techstack:
 **Languages**
